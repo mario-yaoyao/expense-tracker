@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="LICENSE.txt" />
+  </Folder>
   <Project Path="BudgetWise.Api/BudgetWise.Api.csproj" />
   <Project Path="BudgetWise.BLL/BudgetWise.BLL.csproj" />
   <Project Path="BudgetWise.CryptoTools/BudgetWise.CryptoTools.csproj" />
